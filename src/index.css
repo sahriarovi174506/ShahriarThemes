@@ -1,0 +1,200 @@
+/* ---------------- Google fonts ------------------ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* ---------------- Basic css ------------------ */
+:root {
+  scroll-behavior: unset;
+  --white: #ffffff;
+  --bg_primary: #ffffff;
+  --bg_secondary: #F9FAFB;
+  --body: #4B5563;
+  --title: #111827;
+  --border: #E5E7EB;
+  --accent: #2563EB;
+  --black: #000000;
+  --blue: #0042FF;
+
+  --white_img: brightness(0) saturate(100%) invert(99%) sepia(0%)
+    saturate(7498%) hue-rotate(67deg) brightness(112%) contrast(100%);
+  --black_img: brightness(0) saturate(100%) invert(0%) sepia(0%) saturate(16%);
+  --accent_img: brightness(0) saturate(100%) invert(28%) sepia(92%) saturate(2670%) hue-rotate(216deg) brightness(95%) contrast(93%);
+
+  --primaryfont: "Roboto", sans-serif;
+  --secondaryfont: "Poppins", sans-serif;
+
+  --menuHeight: 11rem;
+}
+
+img {
+  width: 100%;
+}
+
+html,
+body,
+div,
+span,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+strong,
+i,
+ol,
+ul,
+li,
+form,
+label,
+footer,
+header,
+menu,
+nav,
+section {
+  margin: 0;
+  padding: 0;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none !important;
+  transition: 200ms;
+  color: inherit;
+}
+
+button:focus,
+a:focus,
+input:focus,
+textarea:focus {
+  outline: none;
+}
+
+button {
+  background: none;
+  border: none;
+  outline: none;
+  padding: 0;
+}
+
+/* body */
+body {
+  font-size: 1.6rem;
+  line-height: 1.23;
+  font-weight: 400;
+  color: var(--body);
+  overflow-x: hidden;
+  font-family: var(--primaryfont);
+  background: var(--bg_primary);
+}
+
+.container {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+main {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.figure img,
+.figure {
+  width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+  font-family: var(--secondaryfont);
+  color: var(--title);
+  line-height: 1.1;
+}
+
+
+/* image colros */
+.white_img {
+  -webkit-filter: brightness(0) saturate(100%) invert(99%) sepia(0%)
+    saturate(7498%) hue-rotate(67deg) brightness(112%) contrast(100%);
+  filter: brightness(0) saturate(100%) invert(99%) sepia(0%) saturate(7498%)
+    hue-rotate(67deg) brightness(112%) contrast(100%);
+}
+.black_img {
+  -webkit-filter: brightness(0) saturate(100%) invert(0%) sepia(0%)
+    saturate(16%) hue-rotate(309deg) brightness(93%) contrast(107%);
+  filter: brightness(0) saturate(100%) invert(0%) sepia(0%) saturate(16%)
+    hue-rotate(309deg) brightness(93%) contrast(107%);
+}
+
+/* Font Weights */
+.f_300 {
+  font-weight: 300 !important;
+}
+.f_400 {
+  font-weight: 400 !important;
+}
+.f_500 {
+  font-weight: 500 !important;
+}
+.f_600 {
+  font-weight: 600 !important;
+}
+.f_700 {
+  font-weight: 700 !important;
+}
+.f_800 {
+  font-weight: 800 !important;
+}
+.f_900 {
+  font-weight: 900 !important;
+}
+
+/* titles */
+.title_64 {
+  font-size: 6.4rem;
+}
+.title_48 {
+  font-size: 4.8rem;
+}
+.title_42 {
+  font-size: 4.2rem;
+}
+.title_38 {
+  font-size: 3.8rem;
+}
+.title_32 {
+  font-size: 3.2rem;
+}
+.title_28 {
+  font-size: 2.8rem;
+}
+.title_24 {
+  font-size: 2.4rem;
+}
+
+/* texts */
+.text_xl {
+  font-size: 2rem;
+}
+.text_lg {
+  font-size: 1.8rem;
+}
+.text_md {
+  font-size: 1.6rem;
+}
+.text_sm {
+  font-size: 1.4rem;
+}
+.text_xsm {
+  font-size: 1.2rem;
+}
