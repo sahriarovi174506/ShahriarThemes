@@ -6,6 +6,9 @@
     max-width: 136rem;
     margin: 0 auto;
   }
+  .pb_10 {
+    padding-bottom: 2rem;
+}
 }
 
 @media (max-width: 992px) {
@@ -18,4 +21,8 @@
   .hero_btns {
     flex-direction: column;
   }
+  .container {
+    padding: 0 2rem;
+  }
+
 }

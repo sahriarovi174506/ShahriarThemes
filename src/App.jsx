@@ -1,4 +1,5 @@
 import Counter from "./components/counter";
+import FAQSection from "./components/faq";
 import Footer from "./components/footer";
 import Header from "./components/header";
 import Hero from "./components/hero";
@@ -10,13 +11,18 @@ function App() {
     <>
       <Utilities />
       <div className="App">
-        <Header />
+        <header>
+          <Header />
+        </header>
         <main>
           <Hero />
           <Projects />
           <Counter />
-          <Footer />
+          <FAQSection />
         </main>
+        <footer className="footer_area pt_100 pb_30">
+          <Footer />
+        </footer>
       </div>
     </>
   );
