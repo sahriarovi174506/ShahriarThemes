@@ -21,8 +21,9 @@ function Home() {
           <Projects />
           {/* <Marquee /> */}
           <DownloadButton
-            templateKey="spodge_downloads"
             downloadUrl="https://github.com/sahriarovi174506/spodge/archive/refs/heads/main.zip"
+            templateKey="spodge_downloads" // Make sure this is a string, not undefined
+            label="Download Template"
           />
           <Counter />
           <FAQSection />
