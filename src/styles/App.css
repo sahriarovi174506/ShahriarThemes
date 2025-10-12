@@ -43,8 +43,9 @@ header {
   transition: 0.25s ease;
 }
 
-.nav-link:hover {
-  color: var(--accent);
+.nav-link:hover,
+.nav-link.active {
+  color: var(--accent) !important;
 }
 
 .navbar-nav {
@@ -301,7 +302,6 @@ header .button {
   object-fit: cover;
   transition: 0.25s ease;
 }
-
 
 .Project_Card:hover .project_img > img {
   transform: scale(1.05);

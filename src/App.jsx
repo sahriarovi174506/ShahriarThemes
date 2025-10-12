@@ -1,30 +1,21 @@
-import Counter from "./components/counter";
-import FAQSection from "./components/faq";
-import Footer from "./components/footer";
-import Header from "./components/header";
-import Hero from "./components/hero";
-import Projects from "./components/projects";
-import Utilities from "./components/utilities";
+// App.js
+import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
+import About from "./pages/About";
+// import Services from "./pages/Services";
+// import Contact from "./pages/Contact";
+import Home from "./pages/Home";
+
 
 function App() {
   return (
-    <>
-      <Utilities />
-      <div className="App">
-        <header>
-          <Header />
-        </header>
-        <main>
-          <Hero />
-          <Projects />
-          <Counter />
-          <FAQSection />
-        </main>
-        <footer className="footer_area pt_100 pb_30">
-          <Footer />
-        </footer>
-      </div>
-    </>
+    <Router>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        {/* <Route path="/services" element={<Services />} />
+        <Route path="/contact" element={<Contact />} /> */}
+      </Routes>
+    </Router>
   );
 }
 

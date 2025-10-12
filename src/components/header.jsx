@@ -1,4 +1,5 @@
-import { Navbar, Container, Nav, Button } from "react-bootstrap";
+import { NavLink } from "react-router-dom";
+import { Navbar, Container, Nav } from "react-bootstrap";
 import { useState, useEffect } from "react";
 import BtnText from "./btntext";
 
@@ -7,40 +8,62 @@ const Header = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      // Check if scrolled 10px or more from top
-      if (window.scrollY >= 10) {
-        setIsSticky(true);
-      } else {
-        setIsSticky(false);
-      }
+      setIsSticky(window.scrollY >= 10);
     };
 
-    // Add scroll event listener
     window.addEventListener("scroll", handleScroll);
-
-    // Clean up the event listener on component unmount
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   return (
     <Navbar expand="lg" className={isSticky ? "menu_sticky" : ""}>
       <Container>
-        <Navbar.Brand href="#">
+        <NavLink className="navbar-brand" to="/">
           <span>Shahriar</span>Themes
-        </Navbar.Brand>
+        </NavLink>
         <Navbar.Toggle aria-controls="navbar-nav" />
         <Navbar.Collapse
           id="navbar-nav"
           className="d-flex align-items-center gap-5"
         >
           <Nav className="ms-auto">
-            <Nav.Link href="#free-templates">Free Templates</Nav.Link>
-            <Nav.Link href="#services">Services</Nav.Link>
-            <Nav.Link href="#about">About</Nav.Link>
-            <Nav.Link href="#blog">Blog</Nav.Link>
-            <Nav.Link href="#contact">Contact</Nav.Link>
+            <NavLink 
+              className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")} 
+              to="/"
+              end
+            >
+              Home
+            </NavLink>
+            <NavLink 
+              className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")} 
+              to="/templates"
+            >
+              Free Templates
+            </NavLink>
+            <NavLink 
+              className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")} 
+              to="/services"
+            >
+              Services
+            </NavLink>
+            <NavLink 
+              className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")} 
+              to="/about"
+            >
+              About
+            </NavLink>
+            <NavLink 
+              className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")} 
+              to="/blog"
+            >
+              Blog
+            </NavLink>
+            <NavLink 
+              className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")} 
+              to="/contact"
+            >
+              Contact
+            </NavLink>
           </Nav>
           <a className="button button_one" href="#">
             <BtnText text="Free Templates" />

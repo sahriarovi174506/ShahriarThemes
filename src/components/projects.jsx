@@ -132,6 +132,7 @@ export default function Projects() {
                   star={Star}
                   starClass="stars"
                   alt="Project 1"
+                  link="https://shahriar-themes.vercel.app"
                   downloadCounts="9"
                   reviews="20"
                   title="Portfolio Website"
@@ -207,7 +208,12 @@ export default function Projects() {
 function ProjectCard(props) {
   return (
     <div className="Project_Card">
-      <a href="shahriar-themes.vercel.app" className="project_img">
+      <a
+        href={props.link}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="project_img"
+      >
         <img src={props.img} alt={props.alt} data-tags={props.tags} />
         <div className="preview_icon">
           <span className="text_sm text-black mr_10">Watch Live</span>
@@ -222,26 +228,21 @@ function ProjectCard(props) {
         <p className="text_md">{props.desc}</p>
         <div className="project_bottom d-flex align-items-end justify-content-between">
           <div className="project_bottom_left">
-            <div className="review d-flex align-items-center pt_8 pb_8">
-              <div className={props.starClass}>
-                <img src={props.star} alt="Star" />
-                <img src={props.star} alt="Star" />
-                <img src={props.star} alt="Star" />
-                <img src={props.star} alt="Star" />
-                <img src={props.star} alt="Star" />
-              </div>
-              <span className="d-block text_sm">
-                <span className="NumberofReviews pl_5">({props.reviews})</span>
-              </span>
+            <div className={props.starClass}>
+              <img src={props.star} alt="Star" />
+              <img src={props.star} alt="Star" />
+              <img src={props.star} alt="Star" />
+              <img src={props.star} alt="Star" />
+              <img src={props.star} alt="Star" />
             </div>
+            <span className="d-block text_sm">
+              <span className="NumberofReviews pl_5">({props.reviews})</span>
+            </span>
             <p className="text_sm">
               <span className="download_Counts">{props.downloadCounts}</span>{" "}
               Downloads
             </p>
           </div>
-          {/* <a href="#" className="site_icon transparent_icon">
-            <img src={ReadMore} alt="Read More" />
-          </a> */}
           <a className="button button_two button_with_icon" href="#">
             <BtnText text="Read More" icon={ReadMore} />
           </a>
